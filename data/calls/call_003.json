@@ -1,0 +1,66 @@
+{
+  "call_id": "call_003",
+  "firm_id": "okafor",
+  "started_at": "2026-11-03T07:46:00-08:00",
+  "caller_number": "+1-555-6072",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 37.2,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Gracias por llamar a Okafor Trial Lawyers. Soy la asistente virtual. ¿En qué le puedo ayudar?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "Me caí en una tienda y me lastimé la espalda.",
+      "start_s": 7.26,
+      "end_s": 11.06
+    },
+    {
+      "role": "assistant",
+      "text": "Lo siento mucho. ¿Cuál es su nombre completo?",
+      "start_s": 11.96,
+      "end_s": 15.0
+    },
+    {
+      "role": "user",
+      "text": "Omar Kim.",
+      "start_s": 16.14,
+      "end_s": 16.94
+    },
+    {
+      "role": "assistant",
+      "text": "¿Y cómo se llama la tienda?",
+      "start_s": 17.5,
+      "end_s": 19.78
+    },
+    {
+      "role": "user",
+      "text": "La tienda FreshWay en la Alameda.",
+      "start_s": 20.35,
+      "end_s": 22.63
+    },
+    {
+      "role": "tool",
+      "name": "conflict_check",
+      "start_s": 22.93,
+      "end_s": 32.01,
+      "result": {
+        "conflict": false
+      }
+    },
+    {
+      "role": "user",
+      "text": "¿Bueno? ¿Sigue ahí?",
+      "start_s": 32.01,
+      "end_s": 33.15
+    }
+  ],
+  "lead": {
+    "name": "Omar Kim",
+    "incident": "slip and fall, back injury",
+    "status": "partial"
+  }
+}

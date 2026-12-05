@@ -1,0 +1,50 @@
+{
+  "call_id": "call_030",
+  "firm_id": "bayside",
+  "started_at": "2026-11-25T22:36:00-08:00",
+  "caller_number": "+1-555-1263",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 32.48,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Bayside Accident Attorneys. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "Hola, mi hijo se cayó en la escuela y se quebró el brazo.",
+      "start_s": 7.56,
+      "end_s": 12.5
+    },
+    {
+      "role": "assistant",
+      "text": "Sorry, I didn't catch that. Could you tell me what happened?",
+      "start_s": 13.51,
+      "end_s": 17.69
+    },
+    {
+      "role": "user",
+      "text": "Un accidente, en la calle Figueroa. Mi esposo y yo estamos lastimados.",
+      "start_s": 21.26,
+      "end_s": 25.82
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry, could you repeat that in English?",
+      "start_s": 26.89,
+      "end_s": 29.93
+    },
+    {
+      "role": "user",
+      "text": "No entiendo. Gracias.",
+      "start_s": 30.84,
+      "end_s": 31.98
+    }
+  ],
+  "lead": {
+    "language": "es",
+    "status": "partial"
+  }
+}

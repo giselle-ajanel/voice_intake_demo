@@ -1,0 +1,68 @@
+{
+  "call_id": "call_009",
+  "firm_id": "okafor",
+  "started_at": "2026-11-12T17:30:00-08:00",
+  "caller_number": "+1-555-3012",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 28.57,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "I hurt my back lifting at the warehouse.",
+      "start_s": 7.02,
+      "end_s": 10.06
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry. Can I get your full name?",
+      "start_s": 10.56,
+      "end_s": 13.6
+    },
+    {
+      "role": "user",
+      "text": "Andre Hernandez.",
+      "start_s": 14.22,
+      "end_s": 15.02
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. Where did it happen?",
+      "start_s": 15.6,
+      "end_s": 17.5
+    },
+    {
+      "role": "user",
+      "text": "On Vermont, near my house.",
+      "start_s": 18.29,
+      "end_s": 20.19
+    },
+    {
+      "role": "assistant",
+      "text": "Okay. And what's your full name?",
+      "start_s": 20.71,
+      "end_s": 22.99
+    },
+    {
+      "role": "user",
+      "text": "I said it already. Andre Hernandez.",
+      "start_s": 24.19,
+      "end_s": 26.47
+    },
+    {
+      "role": "user",
+      "text": "Forget it.",
+      "start_s": 27.27,
+      "end_s": 28.07
+    }
+  ],
+  "lead": {
+    "name": "Andre Hernandez",
+    "status": "partial"
+  }
+}

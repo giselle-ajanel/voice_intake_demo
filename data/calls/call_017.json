@@ -1,0 +1,62 @@
+{
+  "call_id": "call_017",
+  "firm_id": "bayside",
+  "started_at": "2026-11-22T22:33:00-08:00",
+  "caller_number": "+1-555-8905",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 30.27,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Bayside Accident Attorneys. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "I'm calling because my coworker told me, um, that I should call because the forklift",
+      "start_s": 7.39,
+      "end_s": 13.09
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. What's your full name?",
+      "start_s": 11.58,
+      "end_s": 15.0
+    },
+    {
+      "role": "user",
+      "text": "It's Lupe Brooks. But the reason I'm calling is, the thing is that",
+      "start_s": 16.12,
+      "end_s": 21.06
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What date did this happen?",
+      "start_s": 19.73,
+      "end_s": 22.01
+    },
+    {
+      "role": "user",
+      "text": "I'm trying to tell you, it was",
+      "start_s": 22.65,
+      "end_s": 25.31
+    },
+    {
+      "role": "assistant",
+      "text": "Do you already have a lawyer for this?",
+      "start_s": 23.9,
+      "end_s": 26.94
+    },
+    {
+      "role": "user",
+      "text": "You keep cutting me off. Bye.",
+      "start_s": 27.49,
+      "end_s": 29.77
+    }
+  ],
+  "lead": {
+    "name": "Lupe Brooks",
+    "status": "partial"
+  }
+}

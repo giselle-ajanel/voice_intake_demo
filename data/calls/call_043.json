@@ -1,0 +1,44 @@
+{
+  "call_id": "call_043",
+  "firm_id": "rivera_kline",
+  "started_at": "2026-11-11T13:30:00-08:00",
+  "caller_number": "+1-555-9622",
+  "ended_reason": "assistant-forwarded-call",
+  "duration_s": 23.02,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Rivera and Kline Injury Law. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 7.24
+    },
+    {
+      "role": "user",
+      "text": "My son was hit by a car on his bike and he's in surgery right now.",
+      "start_s": 8.54,
+      "end_s": 14.62
+    },
+    {
+      "role": "assistant",
+      "text": "I'm so sorry. I'm connecting you with an attorney right now. Please stay on the line.",
+      "start_s": 15.34,
+      "end_s": 21.42
+    },
+    {
+      "role": "tool",
+      "name": "transfer_call",
+      "start_s": 21.72,
+      "end_s": 22.52,
+      "result": {
+        "to": "catastrophic",
+        "status": "connected"
+      }
+    }
+  ],
+  "lead": {
+    "name": "Maria Flores",
+    "incident": "bicycle collision, son in surgery",
+    "urgency": "catastrophic",
+    "status": "transferred"
+  }
+}

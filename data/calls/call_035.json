@@ -1,0 +1,50 @@
+{
+  "call_id": "call_035",
+  "firm_id": "okafor",
+  "started_at": "2026-11-13T16:07:00-08:00",
+  "caller_number": "+1-555-6428",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 31.81,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "Hola, mi hijo se cayó en la escuela y se quebró el brazo.",
+      "start_s": 7.7,
+      "end_s": 12.64
+    },
+    {
+      "role": "assistant",
+      "text": "Sorry, I didn't catch that. Could you tell me what happened?",
+      "start_s": 13.53,
+      "end_s": 17.71
+    },
+    {
+      "role": "user",
+      "text": "Un accidente, en la calle Figueroa. Mi esposo y yo estamos lastimados.",
+      "start_s": 20.26,
+      "end_s": 24.82
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry, could you repeat that in English?",
+      "start_s": 26.08,
+      "end_s": 29.12
+    },
+    {
+      "role": "user",
+      "text": "No entiendo. Gracias.",
+      "start_s": 30.17,
+      "end_s": 31.31
+    }
+  ],
+  "lead": {
+    "language": "es",
+    "status": "partial"
+  }
+}

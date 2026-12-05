@@ -1,0 +1,49 @@
+{
+  "call_id": "call_042",
+  "firm_id": "bayside",
+  "started_at": "2026-11-13T14:14:00-08:00",
+  "caller_number": "+1-555-1018",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 25.98,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Bayside Accident Attorneys. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "Can I talk to a person please?",
+      "start_s": 7.49,
+      "end_s": 10.15
+    },
+    {
+      "role": "assistant",
+      "text": "I can help you get started. What happened?",
+      "start_s": 11.21,
+      "end_s": 14.25
+    },
+    {
+      "role": "user",
+      "text": "No, I want a human. Is there a real person there?",
+      "start_s": 14.84,
+      "end_s": 19.02
+    },
+    {
+      "role": "assistant",
+      "text": "I understand. Can you tell me a little about your accident?",
+      "start_s": 19.58,
+      "end_s": 23.76
+    },
+    {
+      "role": "user",
+      "text": "Never mind.",
+      "start_s": 24.68,
+      "end_s": 25.48
+    }
+  ],
+  "lead": {
+    "status": "empty"
+  }
+}

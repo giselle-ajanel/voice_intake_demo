@@ -1,0 +1,63 @@
+{
+  "call_id": "call_012",
+  "firm_id": "okafor",
+  "started_at": "2026-11-01T06:50:00-08:00",
+  "caller_number": "+1-555-5577",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 40.12,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "My accident was almost two years ago, the deadline is next week, and my old lawyer dropped me.",
+      "start_s": 7.47,
+      "end_s": 14.31
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. Can I get your full name?",
+      "start_s": 15.44,
+      "end_s": 19.62
+    },
+    {
+      "role": "user",
+      "text": "Omar Kim.",
+      "start_s": 20.73,
+      "end_s": 21.53
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What's the best number to reach you?",
+      "start_s": 22.19,
+      "end_s": 25.23
+    },
+    {
+      "role": "user",
+      "text": "This number. Can I talk to a lawyer now?",
+      "start_s": 27.78,
+      "end_s": 31.2
+    },
+    {
+      "role": "assistant",
+      "text": "An attorney will review your information. Where did the incident happen?",
+      "start_s": 32.02,
+      "end_s": 36.2
+    },
+    {
+      "role": "user",
+      "text": "I can't do this right now.",
+      "start_s": 37.34,
+      "end_s": 39.62
+    }
+  ],
+  "lead": {
+    "name": "Omar Kim",
+    "urgency": "deadline",
+    "status": "partial"
+  }
+}

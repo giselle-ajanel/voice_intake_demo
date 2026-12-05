@@ -1,0 +1,44 @@
+{
+  "call_id": "call_007",
+  "firm_id": "bayside",
+  "started_at": "2026-11-12T16:08:00-08:00",
+  "caller_number": "+1-555-9445",
+  "ended_reason": "assistant-forwarded-call",
+  "duration_s": 21.58,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Bayside Accident Attorneys. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "My son was hit by a car on his bike and he's in surgery right now.",
+      "start_s": 6.98,
+      "end_s": 13.06
+    },
+    {
+      "role": "assistant",
+      "text": "I'm so sorry. I'm connecting you with an attorney right now. Please stay on the line.",
+      "start_s": 13.9,
+      "end_s": 19.98
+    },
+    {
+      "role": "tool",
+      "name": "transfer_call",
+      "start_s": 20.28,
+      "end_s": 21.08,
+      "result": {
+        "to": "catastrophic",
+        "status": "connected"
+      }
+    }
+  ],
+  "lead": {
+    "name": "Keisha Flores",
+    "incident": "bicycle collision, son in surgery",
+    "urgency": "catastrophic",
+    "status": "transferred"
+  }
+}

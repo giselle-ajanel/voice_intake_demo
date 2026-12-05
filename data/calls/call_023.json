@@ -1,0 +1,56 @@
+{
+  "call_id": "call_023",
+  "firm_id": "okafor",
+  "started_at": "2026-11-09T18:09:00-08:00",
+  "caller_number": "+1-555-9791",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 30.39,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "So I was in an accident, well, two accidents actually, the first one was in",
+      "start_s": 7.19,
+      "end_s": 12.89
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. What's your full name?",
+      "start_s": 11.96,
+      "end_s": 15.38
+    },
+    {
+      "role": "user",
+      "text": "It's Tomas Hernandez. But the reason I'm calling is, the thing is that",
+      "start_s": 16.5,
+      "end_s": 21.44
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What date did this happen?",
+      "start_s": 20.35,
+      "end_s": 22.63
+    },
+    {
+      "role": "user",
+      "text": "I'm trying to tell you, it was",
+      "start_s": 23.79,
+      "end_s": 26.45
+    },
+    {
+      "role": "user",
+      "text": "You keep cutting me off. Bye.",
+      "start_s": 27.61,
+      "end_s": 29.89
+    }
+  ],
+  "lead": {
+    "name": "Tomas Hernandez",
+    "status": "partial"
+  }
+}

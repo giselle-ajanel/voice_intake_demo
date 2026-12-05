@@ -1,0 +1,51 @@
+{
+  "call_id": "call_039",
+  "firm_id": "okafor",
+  "started_at": "2026-11-19T12:56:00-08:00",
+  "caller_number": "+1-555-1329",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 34.84,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "Hi, this is Elena Kim, I'm calling to check on my case with Mr. Okafor.",
+      "start_s": 7.32,
+      "end_s": 13.02
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear about your situation. Can you tell me what happened?",
+      "start_s": 13.96,
+      "end_s": 18.9
+    },
+    {
+      "role": "user",
+      "text": "No, I'm already working with your office. I just need an update.",
+      "start_s": 19.6,
+      "end_s": 24.16
+    },
+    {
+      "role": "assistant",
+      "text": "I understand. What date did the incident happen?",
+      "start_s": 26.56,
+      "end_s": 29.6
+    },
+    {
+      "role": "user",
+      "text": "I've been with you for eight months. This is ridiculous.",
+      "start_s": 30.54,
+      "end_s": 34.34
+    }
+  ],
+  "lead": {
+    "name": "Elena Kim",
+    "existing_client": true,
+    "status": "partial"
+  }
+}

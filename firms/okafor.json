@@ -1,0 +1,16 @@
+{
+  "firm_id": "okafor",
+  "name": "Okafor Trial Lawyers",
+  "city": "Fresno, CA",
+  "practice_areas": ["car accident", "workplace injury", "wrongful death", "farm equipment injury"],
+  "languages": ["en", "es"],
+  "hours": "Mon-Sat 7am-7pm; the voice agent answers after hours and overflow",
+  "transfers": {
+    "catastrophic": {"to": "Senior attorney", "number": "+1-555-0201"},
+    "existing_client": {"to": "Paralegal team", "number": "+1-555-0202"},
+    "deadline": {"to": "Senior attorney", "number": "+1-555-0201"},
+    "human_request": {"to": "Front desk", "number": "+1-555-0203"}
+  },
+  "intake_questions": ["full name", "best callback number", "what happened", "date of the incident", "employer or other party", "injuries and treatment", "already have a lawyer", "names of everyone involved (for the conflict check)"],
+  "statute_rules": {"default_years": 2, "government_claim_months": 6}
+}

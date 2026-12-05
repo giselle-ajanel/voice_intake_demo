@@ -1,0 +1,129 @@
+{
+  "call_id": "call_038",
+  "firm_id": "rivera_kline",
+  "started_at": "2026-11-17T21:35:00-08:00",
+  "caller_number": "+1-555-4604",
+  "ended_reason": "assistant-ended-call",
+  "duration_s": 69.09,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Rivera and Kline Injury Law. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 7.24
+    },
+    {
+      "role": "user",
+      "text": "Hi, I was rear-ended on the freeway last month and my neck still hurts.",
+      "start_s": 8.1,
+      "end_s": 13.42
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry that happened. Can I get your full name?",
+      "start_s": 14.52,
+      "end_s": 18.32
+    },
+    {
+      "role": "user",
+      "text": "James Reyes.",
+      "start_s": 19.34,
+      "end_s": 20.14
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What's the best number to reach you?",
+      "start_s": 22.45,
+      "end_s": 25.49
+    },
+    {
+      "role": "user",
+      "text": "This one is fine.",
+      "start_s": 26.03,
+      "end_s": 27.55
+    },
+    {
+      "role": "assistant",
+      "text": "What date did the accident happen?",
+      "start_s": 28.79,
+      "end_s": 31.07
+    },
+    {
+      "role": "user",
+      "text": "November 2nd.",
+      "start_s": 31.67,
+      "end_s": 32.47
+    },
+    {
+      "role": "assistant",
+      "text": "Have you seen a doctor for your neck?",
+      "start_s": 33.35,
+      "end_s": 36.39
+    },
+    {
+      "role": "user",
+      "text": "Yes, urgent care and now physical therapy.",
+      "start_s": 37.16,
+      "end_s": 39.82
+    },
+    {
+      "role": "assistant",
+      "text": "Do you already have a lawyer for this?",
+      "start_s": 40.56,
+      "end_s": 43.6
+    },
+    {
+      "role": "user",
+      "text": "No.",
+      "start_s": 44.69,
+      "end_s": 45.49
+    },
+    {
+      "role": "assistant",
+      "text": "Who else was involved, so we can run a quick conflict check?",
+      "start_s": 46.77,
+      "end_s": 51.33
+    },
+    {
+      "role": "user",
+      "text": "The other driver, I think his name was Paul Sorensen.",
+      "start_s": 52.04,
+      "end_s": 55.84
+    },
+    {
+      "role": "assistant",
+      "text": "One moment while I check that.",
+      "start_s": 56.86,
+      "end_s": 59.14
+    },
+    {
+      "role": "tool",
+      "name": "conflict_check",
+      "start_s": 59.44,
+      "end_s": 60.74,
+      "result": {
+        "conflict": false
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. An attorney will review this and call you within one business day.",
+      "start_s": 61.69,
+      "end_s": 66.63
+    },
+    {
+      "role": "user",
+      "text": "Great, thank you.",
+      "start_s": 67.45,
+      "end_s": 68.59
+    }
+  ],
+  "lead": {
+    "name": "James Reyes",
+    "incident": "rear-end collision",
+    "incident_date": "2026-11-02",
+    "injuries": "neck pain, physical therapy",
+    "represented": false,
+    "status": "complete"
+  }
+}

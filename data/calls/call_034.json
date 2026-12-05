@@ -1,0 +1,66 @@
+{
+  "call_id": "call_034",
+  "firm_id": "rivera_kline",
+  "started_at": "2026-11-21T22:17:00-08:00",
+  "caller_number": "+1-555-2846",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 44.26,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Rivera and Kline Injury Law. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 7.24
+    },
+    {
+      "role": "user",
+      "text": "I tripped on a broken step at my apartment and hurt my knee.",
+      "start_s": 7.91,
+      "end_s": 12.85
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. What's your full name?",
+      "start_s": 14.11,
+      "end_s": 17.53
+    },
+    {
+      "role": "user",
+      "text": "Grace Torres.",
+      "start_s": 18.2,
+      "end_s": 19.0
+    },
+    {
+      "role": "assistant",
+      "text": "And who else was involved, if you know?",
+      "start_s": 19.97,
+      "end_s": 23.01
+    },
+    {
+      "role": "user",
+      "text": "It was the FreshWay on Alameda.",
+      "start_s": 24.11,
+      "end_s": 26.39
+    },
+    {
+      "role": "tool",
+      "name": "create_lead",
+      "start_s": 26.69,
+      "end_s": 38.45,
+      "result": {
+        "ok": true
+      }
+    },
+    {
+      "role": "user",
+      "text": "Hello? Are you still there?",
+      "start_s": 38.45,
+      "end_s": 40.35
+    }
+  ],
+  "lead": {
+    "name": "Grace Torres",
+    "incident": "injury, details partly captured",
+    "status": "partial"
+  }
+}

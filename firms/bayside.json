@@ -1,0 +1,16 @@
+{
+  "firm_id": "bayside",
+  "name": "Bayside Accident Attorneys",
+  "city": "Oakland, CA",
+  "practice_areas": ["car accident", "bicycle accident", "pedestrian accident", "rideshare accident"],
+  "languages": ["en"],
+  "hours": "24/7 voice agent; humans Mon-Fri 9am-5pm",
+  "transfers": {
+    "catastrophic": {"to": "Managing partner", "number": "+1-555-0301"},
+    "existing_client": {"to": "Client services", "number": "+1-555-0302"},
+    "deadline": {"to": "Managing partner", "number": "+1-555-0301"},
+    "human_request": {"to": "Client services", "number": "+1-555-0302"}
+  },
+  "intake_questions": ["full name", "best callback number", "what happened", "date of the incident", "rideshare or not", "injuries and treatment", "already have a lawyer", "names of everyone involved (for the conflict check)"],
+  "statute_rules": {"default_years": 2, "government_claim_months": 6}
+}

@@ -1,0 +1,37 @@
+{
+  "call_id": "call_013",
+  "firm_id": "okafor",
+  "started_at": "2026-11-12T17:05:00-08:00",
+  "caller_number": "+1-555-4612",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 19.01,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "Is this one of those automated things?",
+      "start_s": 7.46,
+      "end_s": 10.12
+    },
+    {
+      "role": "assistant",
+      "text": "I can help you get started. What happened?",
+      "start_s": 10.9,
+      "end_s": 13.94
+    },
+    {
+      "role": "user",
+      "text": "I'll just call back when someone's in the office.",
+      "start_s": 15.09,
+      "end_s": 18.51
+    }
+  ],
+  "lead": {
+    "status": "empty"
+  }
+}

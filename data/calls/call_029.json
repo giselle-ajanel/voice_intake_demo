@@ -1,0 +1,63 @@
+{
+  "call_id": "call_029",
+  "firm_id": "bayside",
+  "started_at": "2026-11-05T18:48:00-08:00",
+  "caller_number": "+1-555-6343",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 37.71,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Bayside Accident Attorneys. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "My husband was hit by a truck. He's in the ICU and they say he might be paralyzed.",
+      "start_s": 7.1,
+      "end_s": 13.94
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. Can I get your full name?",
+      "start_s": 14.91,
+      "end_s": 19.09
+    },
+    {
+      "role": "user",
+      "text": "Rosa Washington.",
+      "start_s": 19.91,
+      "end_s": 20.71
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What's the best number to reach you?",
+      "start_s": 21.45,
+      "end_s": 24.49
+    },
+    {
+      "role": "user",
+      "text": "This number. Can I talk to a lawyer now?",
+      "start_s": 25.49,
+      "end_s": 28.91
+    },
+    {
+      "role": "assistant",
+      "text": "An attorney will review your information. Where did the incident happen?",
+      "start_s": 29.48,
+      "end_s": 33.66
+    },
+    {
+      "role": "user",
+      "text": "I can't do this right now.",
+      "start_s": 34.93,
+      "end_s": 37.21
+    }
+  ],
+  "lead": {
+    "name": "Rosa Washington",
+    "urgency": "icu",
+    "status": "partial"
+  }
+}

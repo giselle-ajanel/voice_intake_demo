@@ -1,0 +1,62 @@
+{
+  "call_id": "call_001",
+  "firm_id": "okafor",
+  "started_at": "2026-11-26T11:44:00-08:00",
+  "caller_number": "+1-555-4999",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 29.61,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "I'm calling because my coworker told me, um, that I should call because the forklift",
+      "start_s": 7.55,
+      "end_s": 13.25
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. What's your full name?",
+      "start_s": 11.95,
+      "end_s": 15.37
+    },
+    {
+      "role": "user",
+      "text": "It's Hector Hernandez. But the reason I'm calling is, the thing is that",
+      "start_s": 16.37,
+      "end_s": 21.31
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What date did this happen?",
+      "start_s": 20.06,
+      "end_s": 22.34
+    },
+    {
+      "role": "user",
+      "text": "Hold on, let me explain, so",
+      "start_s": 23.46,
+      "end_s": 25.74
+    },
+    {
+      "role": "assistant",
+      "text": "Do you already have a lawyer for this?",
+      "start_s": 24.19,
+      "end_s": 27.23
+    },
+    {
+      "role": "user",
+      "text": "Ugh. Forget it.",
+      "start_s": 27.97,
+      "end_s": 29.11
+    }
+  ],
+  "lead": {
+    "name": "Hector Hernandez",
+    "status": "partial"
+  }
+}

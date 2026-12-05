@@ -1,0 +1,50 @@
+{
+  "call_id": "call_010",
+  "firm_id": "okafor",
+  "started_at": "2026-11-06T22:01:00-08:00",
+  "caller_number": "+1-555-4362",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 25.14,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "I was in a fender bender, probably nothing, but my friend said to call.",
+      "start_s": 7.36,
+      "end_s": 12.68
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. Can I get your full name?",
+      "start_s": 13.43,
+      "end_s": 17.61
+    },
+    {
+      "role": "user",
+      "text": "Kevin Bennett.",
+      "start_s": 18.23,
+      "end_s": 19.03
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What happened?",
+      "start_s": 20.13,
+      "end_s": 21.27
+    },
+    {
+      "role": "user",
+      "text": "You know what, I'll think about it.",
+      "start_s": 21.98,
+      "end_s": 24.64
+    }
+  ],
+  "lead": {
+    "name": "Kevin Bennett",
+    "status": "partial"
+  }
+}

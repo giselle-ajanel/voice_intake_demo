@@ -1,0 +1,50 @@
+{
+  "call_id": "call_006",
+  "firm_id": "bayside",
+  "started_at": "2026-11-01T21:53:00-08:00",
+  "caller_number": "+1-555-3987",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 29.97,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Bayside Accident Attorneys. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "I was in a fender bender, probably nothing, but my friend said to call.",
+      "start_s": 7.55,
+      "end_s": 12.87
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. Can I get your full name?",
+      "start_s": 14.16,
+      "end_s": 18.34
+    },
+    {
+      "role": "user",
+      "text": "Lupe Reyes.",
+      "start_s": 21.55,
+      "end_s": 22.35
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What happened?",
+      "start_s": 20.99,
+      "end_s": 22.13
+    },
+    {
+      "role": "user",
+      "text": "Actually, I need to talk to my wife first. I'll call back.",
+      "start_s": 24.91,
+      "end_s": 29.47
+    }
+  ],
+  "lead": {
+    "name": "Lupe Reyes",
+    "status": "partial"
+  }
+}

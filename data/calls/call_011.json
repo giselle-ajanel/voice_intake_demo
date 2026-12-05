@@ -1,0 +1,63 @@
+{
+  "call_id": "call_011",
+  "firm_id": "okafor",
+  "started_at": "2026-11-06T17:49:00-08:00",
+  "caller_number": "+1-555-4650",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 38.61,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "My accident was almost two years ago, the deadline is next week, and my old lawyer dropped me.",
+      "start_s": 7.53,
+      "end_s": 14.37
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. Can I get your full name?",
+      "start_s": 15.6,
+      "end_s": 19.78
+    },
+    {
+      "role": "user",
+      "text": "Grace Morales.",
+      "start_s": 20.89,
+      "end_s": 21.69
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What's the best number to reach you?",
+      "start_s": 22.43,
+      "end_s": 25.47
+    },
+    {
+      "role": "user",
+      "text": "This number. Can I talk to a lawyer now?",
+      "start_s": 26.48,
+      "end_s": 29.9
+    },
+    {
+      "role": "assistant",
+      "text": "An attorney will review your information. Where did the incident happen?",
+      "start_s": 30.47,
+      "end_s": 34.65
+    },
+    {
+      "role": "user",
+      "text": "I can't do this right now.",
+      "start_s": 35.83,
+      "end_s": 38.11
+    }
+  ],
+  "lead": {
+    "name": "Grace Morales",
+    "urgency": "deadline",
+    "status": "partial"
+  }
+}

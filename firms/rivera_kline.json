@@ -1,0 +1,16 @@
+{
+  "firm_id": "rivera_kline",
+  "name": "Rivera & Kline Injury Law",
+  "city": "Los Angeles, CA",
+  "practice_areas": ["car accident", "truck accident", "slip and fall", "dog bite", "wrongful death"],
+  "languages": ["en", "es"],
+  "hours": "Mon-Fri 8am-6pm; the voice agent answers after hours",
+  "transfers": {
+    "catastrophic": {"to": "Partner on call", "number": "+1-555-0101"},
+    "existing_client": {"to": "Case manager line", "number": "+1-555-0102"},
+    "deadline": {"to": "Intake supervisor", "number": "+1-555-0103"},
+    "human_request": {"to": "Intake team", "number": "+1-555-0104"}
+  },
+  "intake_questions": ["full name", "best callback number", "what happened", "date of the incident", "where it happened", "injuries and treatment", "already have a lawyer", "names of everyone involved (for the conflict check)"],
+  "statute_rules": {"default_years": 2, "government_claim_months": 6}
+}

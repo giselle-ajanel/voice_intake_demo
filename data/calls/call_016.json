@@ -1,0 +1,50 @@
+{
+  "call_id": "call_016",
+  "firm_id": "rivera_kline",
+  "started_at": "2026-11-17T19:52:00-08:00",
+  "caller_number": "+1-555-9219",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 27.38,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Rivera and Kline Injury Law. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 7.24
+    },
+    {
+      "role": "user",
+      "text": "I was in a fender bender, probably nothing, but my friend said to call.",
+      "start_s": 8.18,
+      "end_s": 13.5
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. Can I get your full name?",
+      "start_s": 14.67,
+      "end_s": 18.85
+    },
+    {
+      "role": "user",
+      "text": "Tomas Kim.",
+      "start_s": 19.4,
+      "end_s": 20.2
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What happened?",
+      "start_s": 21.29,
+      "end_s": 22.43
+    },
+    {
+      "role": "user",
+      "text": "Oh, my boss is calling, I have to go.",
+      "start_s": 23.46,
+      "end_s": 26.88
+    }
+  ],
+  "lead": {
+    "name": "Tomas Kim",
+    "status": "partial"
+  }
+}

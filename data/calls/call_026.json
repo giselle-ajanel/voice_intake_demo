@@ -1,0 +1,66 @@
+{
+  "call_id": "call_026",
+  "firm_id": "bayside",
+  "started_at": "2026-11-16T18:32:00-08:00",
+  "caller_number": "+1-555-6042",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 40.81,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Bayside Accident Attorneys. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "Yeah, I slipped in a grocery store and broke my wrist.",
+      "start_s": 6.99,
+      "end_s": 11.17
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. What's your full name?",
+      "start_s": 12.07,
+      "end_s": 15.49
+    },
+    {
+      "role": "user",
+      "text": "Keisha Carter.",
+      "start_s": 16.77,
+      "end_s": 17.57
+    },
+    {
+      "role": "assistant",
+      "text": "And who else was involved, if you know?",
+      "start_s": 18.48,
+      "end_s": 21.52
+    },
+    {
+      "role": "user",
+      "text": "It was the FreshWay on Alameda.",
+      "start_s": 22.77,
+      "end_s": 25.05
+    },
+    {
+      "role": "tool",
+      "name": "conflict_check",
+      "start_s": 25.35,
+      "end_s": 35.64,
+      "result": {
+        "ok": true
+      }
+    },
+    {
+      "role": "user",
+      "text": "Did I lose you?",
+      "start_s": 35.64,
+      "end_s": 37.16
+    }
+  ],
+  "lead": {
+    "name": "Keisha Carter",
+    "incident": "injury, details partly captured",
+    "status": "partial"
+  }
+}

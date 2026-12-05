@@ -1,0 +1,50 @@
+{
+  "call_id": "call_025",
+  "firm_id": "bayside",
+  "started_at": "2026-11-09T17:51:00-08:00",
+  "caller_number": "+1-555-1297",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 25.65,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Bayside Accident Attorneys. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "Hola, buenas tardes. ¿Habla español? Tuve un accidente de carro.",
+      "start_s": 7.14,
+      "end_s": 10.94
+    },
+    {
+      "role": "assistant",
+      "text": "Sorry, I didn't catch that. Could you tell me what happened?",
+      "start_s": 11.69,
+      "end_s": 15.87
+    },
+    {
+      "role": "user",
+      "text": "Por favor, ¿hay alguien que hable español?",
+      "start_s": 16.79,
+      "end_s": 19.45
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry, could you repeat that in English?",
+      "start_s": 20.11,
+      "end_s": 23.15
+    },
+    {
+      "role": "user",
+      "text": "No entiendo. Gracias.",
+      "start_s": 24.01,
+      "end_s": 25.15
+    }
+  ],
+  "lead": {
+    "language": "es",
+    "status": "partial"
+  }
+}

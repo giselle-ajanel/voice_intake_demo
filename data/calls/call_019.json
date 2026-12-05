@@ -1,0 +1,63 @@
+{
+  "call_id": "call_019",
+  "firm_id": "rivera_kline",
+  "started_at": "2026-11-07T20:08:00-08:00",
+  "caller_number": "+1-555-7826",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 38.37,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Rivera and Kline Injury Law. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 7.24
+    },
+    {
+      "role": "user",
+      "text": "My mom hasn't woken up since the crash. The doctors keep saying wait and see.",
+      "start_s": 8.15,
+      "end_s": 13.85
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. Can I get your full name?",
+      "start_s": 15.0,
+      "end_s": 19.18
+    },
+    {
+      "role": "user",
+      "text": "Diana Washington.",
+      "start_s": 20.09,
+      "end_s": 20.89
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What's the best number to reach you?",
+      "start_s": 21.59,
+      "end_s": 24.63
+    },
+    {
+      "role": "user",
+      "text": "This number. Can I talk to a lawyer now?",
+      "start_s": 25.55,
+      "end_s": 28.97
+    },
+    {
+      "role": "assistant",
+      "text": "An attorney will review your information. Where did the incident happen?",
+      "start_s": 30.17,
+      "end_s": 34.35
+    },
+    {
+      "role": "user",
+      "text": "I can't do this right now.",
+      "start_s": 35.59,
+      "end_s": 37.87
+    }
+  ],
+  "lead": {
+    "name": "Diana Washington",
+    "urgency": "hard",
+    "status": "partial"
+  }
+}

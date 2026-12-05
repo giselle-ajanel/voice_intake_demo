@@ -1,0 +1,66 @@
+{
+  "call_id": "call_008",
+  "firm_id": "bayside",
+  "started_at": "2026-11-07T08:13:00-08:00",
+  "caller_number": "+1-555-8219",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 38.64,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Bayside Accident Attorneys. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "I tripped on a broken step at my apartment and hurt my knee.",
+      "start_s": 7.7,
+      "end_s": 12.64
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry to hear that. What's your full name?",
+      "start_s": 13.76,
+      "end_s": 17.18
+    },
+    {
+      "role": "user",
+      "text": "Derek Carter.",
+      "start_s": 18.38,
+      "end_s": 19.18
+    },
+    {
+      "role": "assistant",
+      "text": "And who else was involved, if you know?",
+      "start_s": 20.32,
+      "end_s": 23.36
+    },
+    {
+      "role": "user",
+      "text": "My landlord, Parkview Properties.",
+      "start_s": 24.18,
+      "end_s": 25.7
+    },
+    {
+      "role": "tool",
+      "name": "create_lead",
+      "start_s": 26.0,
+      "end_s": 33.52,
+      "result": {
+        "ok": true
+      }
+    },
+    {
+      "role": "user",
+      "text": "Did I lose you?",
+      "start_s": 33.52,
+      "end_s": 35.04
+    }
+  ],
+  "lead": {
+    "name": "Derek Carter",
+    "incident": "injury, details partly captured",
+    "status": "partial"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "call_id": "call_040",
+  "firm_id": "okafor",
+  "started_at": "2026-11-28T06:08:00-08:00",
+  "caller_number": "+1-555-1528",
+  "ended_reason": "assistant-ended-call",
+  "duration_s": 66.26,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Okafor Trial Lawyers. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 6.48
+    },
+    {
+      "role": "user",
+      "text": "Hi, I was rear-ended on the freeway last month and my neck still hurts.",
+      "start_s": 7.31,
+      "end_s": 12.63
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry that happened. Can I get your full name?",
+      "start_s": 13.55,
+      "end_s": 17.35
+    },
+    {
+      "role": "user",
+      "text": "Marcus Jackson.",
+      "start_s": 18.15,
+      "end_s": 18.95
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. What's the best number to reach you?",
+      "start_s": 19.72,
+      "end_s": 22.76
+    },
+    {
+      "role": "user",
+      "text": "This one is fine.",
+      "start_s": 23.31,
+      "end_s": 24.83
+    },
+    {
+      "role": "assistant",
+      "text": "What date did the accident happen?",
+      "start_s": 25.55,
+      "end_s": 27.83
+    },
+    {
+      "role": "user",
+      "text": "November 2nd.",
+      "start_s": 29.1,
+      "end_s": 29.9
+    },
+    {
+      "role": "assistant",
+      "text": "Have you seen a doctor for your neck?",
+      "start_s": 30.5,
+      "end_s": 33.54
+    },
+    {
+      "role": "user",
+      "text": "Yes, urgent care and now physical therapy.",
+      "start_s": 34.44,
+      "end_s": 37.1
+    },
+    {
+      "role": "assistant",
+      "text": "Do you already have a lawyer for this?",
+      "start_s": 38.1,
+      "end_s": 41.14
+    },
+    {
+      "role": "user",
+      "text": "No.",
+      "start_s": 42.33,
+      "end_s": 43.13
+    },
+    {
+      "role": "assistant",
+      "text": "Who else was involved, so we can run a quick conflict check?",
+      "start_s": 43.8,
+      "end_s": 48.36
+    },
+    {
+      "role": "user",
+      "text": "The other driver, I think his name was Paul Sorensen.",
+      "start_s": 49.08,
+      "end_s": 52.88
+    },
+    {
+      "role": "assistant",
+      "text": "One moment while I check that.",
+      "start_s": 53.58,
+      "end_s": 55.86
+    },
+    {
+      "role": "tool",
+      "name": "conflict_check",
+      "start_s": 56.16,
+      "end_s": 57.56,
+      "result": {
+        "conflict": false
+      }
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. An attorney will review this and call you within one business day.",
+      "start_s": 58.42,
+      "end_s": 63.36
+    },
+    {
+      "role": "user",
+      "text": "Great, thank you.",
+      "start_s": 64.62,
+      "end_s": 65.76
+    }
+  ],
+  "lead": {
+    "name": "Marcus Jackson",
+    "incident": "rear-end collision",
+    "incident_date": "2026-11-02",
+    "injuries": "neck pain, physical therapy",
+    "represented": false,
+    "status": "complete"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "call_id": "call_020",
+  "firm_id": "rivera_kline",
+  "started_at": "2026-11-15T13:47:00-08:00",
+  "caller_number": "+1-555-2542",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 32.23,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Rivera and Kline Injury Law. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 7.24
+    },
+    {
+      "role": "user",
+      "text": "I got rear-ended at a stoplight.",
+      "start_s": 7.8,
+      "end_s": 10.08
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry. Can I get your full name?",
+      "start_s": 10.77,
+      "end_s": 13.81
+    },
+    {
+      "role": "user",
+      "text": "Kevin Jackson.",
+      "start_s": 14.37,
+      "end_s": 15.17
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. Where did it happen?",
+      "start_s": 18.59,
+      "end_s": 20.49
+    },
+    {
+      "role": "user",
+      "text": "On Vermont, near my house.",
+      "start_s": 21.62,
+      "end_s": 23.52
+    },
+    {
+      "role": "assistant",
+      "text": "Okay. And what's your full name?",
+      "start_s": 24.74,
+      "end_s": 27.02
+    },
+    {
+      "role": "user",
+      "text": "I said it already. Kevin Jackson.",
+      "start_s": 27.64,
+      "end_s": 29.92
+    },
+    {
+      "role": "user",
+      "text": "Forget it.",
+      "start_s": 30.93,
+      "end_s": 31.73
+    }
+  ],
+  "lead": {
+    "name": "Kevin Jackson",
+    "status": "partial"
+  }
+}

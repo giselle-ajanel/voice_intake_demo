@@ -1,0 +1,66 @@
+{
+  "call_id": "call_018",
+  "firm_id": "rivera_kline",
+  "started_at": "2026-11-20T22:38:00-08:00",
+  "caller_number": "+1-555-9391",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 41.0,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Gracias por llamar a Rivera and Kline Injury Law. Soy la asistente virtual. ¿En qué le puedo ayudar?",
+      "start_s": 0.4,
+      "end_s": 7.24
+    },
+    {
+      "role": "user",
+      "text": "Me caí en una tienda y me lastimé la espalda.",
+      "start_s": 7.96,
+      "end_s": 11.76
+    },
+    {
+      "role": "assistant",
+      "text": "Lo siento mucho. ¿Cuál es su nombre completo?",
+      "start_s": 12.88,
+      "end_s": 15.92
+    },
+    {
+      "role": "user",
+      "text": "Kevin Carter.",
+      "start_s": 16.83,
+      "end_s": 17.63
+    },
+    {
+      "role": "assistant",
+      "text": "¿Y cómo se llama la tienda?",
+      "start_s": 18.58,
+      "end_s": 20.86
+    },
+    {
+      "role": "user",
+      "text": "La tienda FreshWay en la Alameda.",
+      "start_s": 21.97,
+      "end_s": 24.25
+    },
+    {
+      "role": "tool",
+      "name": "conflict_check",
+      "start_s": 24.55,
+      "end_s": 36.2,
+      "result": {
+        "conflict": false
+      }
+    },
+    {
+      "role": "user",
+      "text": "¿Bueno? ¿Sigue ahí?",
+      "start_s": 36.2,
+      "end_s": 37.34
+    }
+  ],
+  "lead": {
+    "name": "Kevin Carter",
+    "incident": "slip and fall, back injury",
+    "status": "partial"
+  }
+}

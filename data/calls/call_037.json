@@ -1,0 +1,74 @@
+{
+  "call_id": "call_037",
+  "firm_id": "rivera_kline",
+  "started_at": "2026-11-18T12:46:00-08:00",
+  "caller_number": "+1-555-2320",
+  "ended_reason": "customer-ended-call",
+  "duration_s": 38.32,
+  "turns": [
+    {
+      "role": "assistant",
+      "text": "Thanks for calling Rivera and Kline Injury Law. I'm the firm's virtual intake assistant. How can I help?",
+      "start_s": 0.4,
+      "end_s": 7.24
+    },
+    {
+      "role": "user",
+      "text": "I hurt my back lifting at the warehouse.",
+      "start_s": 7.97,
+      "end_s": 11.01
+    },
+    {
+      "role": "assistant",
+      "text": "I'm sorry. What date did this happen?",
+      "start_s": 12.26,
+      "end_s": 14.92
+    },
+    {
+      "role": "user",
+      "text": "Last Saturday, the 21st.",
+      "start_s": 15.62,
+      "end_s": 17.14
+    },
+    {
+      "role": "assistant",
+      "text": "Thanks. Where did it happen?",
+      "start_s": 17.85,
+      "end_s": 19.75
+    },
+    {
+      "role": "user",
+      "text": "Near my house, on Vermont.",
+      "start_s": 20.66,
+      "end_s": 22.56
+    },
+    {
+      "role": "assistant",
+      "text": "Got it. And what date did this happen?",
+      "start_s": 23.21,
+      "end_s": 26.25
+    },
+    {
+      "role": "user",
+      "text": "I just told you, the 21st.",
+      "start_s": 27.05,
+      "end_s": 29.33
+    },
+    {
+      "role": "assistant",
+      "text": "Thank you. Could you tell me the date of the incident?",
+      "start_s": 30.59,
+      "end_s": 34.77
+    },
+    {
+      "role": "user",
+      "text": "Unbelievable. I'll call someone else.",
+      "start_s": 35.92,
+      "end_s": 37.82
+    }
+  ],
+  "lead": {
+    "name": "Keisha Hernandez",
+    "status": "partial"
+  }
+}
