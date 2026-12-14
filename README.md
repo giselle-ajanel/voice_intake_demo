@@ -1,5 +1,7 @@
 # Hang-up Rescue for Voice Intake Agents
 
+![Voice_Intake_AI_Evaluation thumbnail](assets/thumbnail.jpg)
+
 When a caller hangs up on a law firm's AI voice agent, that's usually a lost case. Hang-up rescue turns every hang-up into two things:
 
 1. **A saved lead.** It works out why the caller hung up, pulls out what they already said, and drafts a callback note for a human intake specialist, in the caller's language. A person approves every callback. Nothing is sent or dialed automatically.
